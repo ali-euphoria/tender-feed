@@ -1,10 +1,9 @@
-TENDER FEED v1 | run 2026-12-05T20:25 PKT | ok=True
-SOURCE | Punjab eProc | OK | rows=832 | Loaded. 9 page(s), 832 rows.
+TENDER FEED v1 | run 2026-12-06T23:10 PKT | ok=True
+SOURCE | Punjab eProc | OK | rows=845 | Loaded. 9 page(s), 845 rows.
 SOURCE | PITB | OK | rows=10 | Loaded. 1 page(s), 10 rows.
-SOURCE | EPADS federal | OK | rows=1251 | Loaded. 13 page(s), 1251 procurements.
-ITEMS | 72 open relevant/adjacent | 1 new since this Mac's last run
+SOURCE | EPADS federal | OK | rows=1291 | Loaded. 14 page(s), 1291 procurements.
+ITEMS | 72 open relevant/adjacent | 0 new since this Mac's last run
 source | id | deadline_pkt | relevance | fit | new | title | agency | link
-EPADS federal | P228435 | 2026-12-06T12:00 | relevant | FIT |  | Repair of Software | Ministry of Human Rights (Ministry of Human Rights) · Single Stage-One Envelope | https://epads.gov.pk/opportunities/federal/procurements/228435
 EPADS federal | P114028 | 2026-12-07T11:00 | relevant | FIT |  | FEATURE COMPARISON OF IN-HOUSE DEVELOPED SOFTWARE’S WITH OFF THE SHELF SYSTEMS / SOFTWAR... | Power Information Technology Company (PITC) (Power Information Technology Company (PITC)) | https://epads.gov.pk/opportunities/federal/procurements/114028
 EPADS federal | P202278 | 2026-12-07T11:00 | relevant |  |  | Implementation of ERP in TESCO | Tribal Electric Supply Company (Tribal Areas Electric Supply Company (TESCO)) · Single Sta | https://epads.gov.pk/opportunities/federal/procurements/202278
 EPADS federal | P199569 | 2026-12-07T11:00 | relevant |  |  | T-4267-FA-RENEWAL OF ORACLE DATABASE ENTERPRISE EDITION & ORACLE DATABASE VAULT | Pakistan Security Printing Corporation (Pvt.) Ltd (Procurement) · Single Stage-One Envelop | https://epads.gov.pk/opportunities/federal/procurements/199569
@@ -16,6 +15,7 @@ Punjab eProc | PB-259402 | 2026-12-07T23:59 | adjacent |  |  | Procurement of Su
 EPADS federal | P217929 | 2026-12-08T10:30 | relevant | FIT |  | Maintenance Support and Development of Mobile Application of Pakistan Meteorological Depar... | Pakistan Meteorological Department Islamabad (Ministry of Defence) · Single Stage-Two Enve | https://epads.gov.pk/opportunities/federal/procurements/217929
 EPADS federal | P201429 | 2026-12-08T11:00 | relevant | FIT |  | Procurement of DNS Security Solution, Web Application Penetration Testing Tool, VAPT Servi... | Independent System and Market Operator (Guarantee) Limited (ISMO) (Independent System and | https://epads.gov.pk/opportunities/federal/procurements/201429
 EPADS federal | P206484 | 2026-12-08T11:00 | relevant | FIT |  | Procurement/Supply of Drone Accessories at PMDC Head Office, Islamabad | Pakistan Mineral Development Corporation (PMDC) · Single Stage-One Envelope | https://epads.gov.pk/opportunities/federal/procurements/206484
+EPADS federal | P226956 | 2026-12-08T15:00 | relevant |  |  | 1) LC-LC multimode fiber patch cords OM3 for Data Center | National Bank of Pakistan (NBP) (National Bank of Pakistan (NBP)) · Request for Quotation | https://epads.gov.pk/opportunities/federal/procurements/226956
 Punjab eProc | PB-DC-07 | 2026-12-08T23:59 | relevant |  |  | Establishment of Disaster Recovery Data Center at PITB Multan (DC-07) | Punjab Information Technology Board | https://eproc.punjab.gov.pk/ActiveTendersDetail.aspx?id=258056
 PITB | PITB-DC-07 | 2026-12-08T23:59 | relevant |  |  | Addendum - Establishment of Disaster Recovery Data Center at PITB Multan (DC-07) |  | https://pitb.gov.pk/system/files?file=ADDEN%20NO_1_DC_07.pdf
 EPADS federal | P213882 | 2026-12-09T11:00 | relevant |  |  | Procurement of Data Center Infrastructure as a Service (IaaS) for NTC at Islamabad | NTC (National Telecommunication corporation (NTC)) · Single Stage-One Envelope | https://epads.gov.pk/opportunities/federal/procurements/213882
@@ -66,7 +66,7 @@ Punjab eProc | PB-260034 | 2026-12-18T23:59 | adjacent |  |  | Procurement of 98
 Punjab eProc | PB-259957 | 2026-12-18T23:59 | relevant |  |  | PROCUREMENT AND SUPPLY OF MANAGED EXTENDED DETECTION AND RESPONSE (MXDR) SERVICES FOR THE PMIU PESRP DATA CENTER LAHORE | Punjab Education Sector Reform Programme | https://eproc.punjab.gov.pk/Tenders/50485054/4950/0212202604192401340506259957.pdf
 Punjab eProc | PB-259920 | 2026-12-18T23:59 | relevant |  |  | PROCUREMENT OF IT EQUIPMENT FOR DIGITAL TRANSFORMATION SYSTEM (DTS) | Punjab Seed Corporation | https://eproc.punjab.gov.pk/Tenders/50485054/4950/0112202607113845361334259920.pdf
 Punjab eProc | PB-259783 | 2026-12-20T23:59 | relevant |  |  | Procurement of Medicines Surgical Disposables etc. on Day to Day basis (LPDD) through online PITB portal | The Childrens Hospital Lahore | https://eproc.punjab.gov.pk/Tenders/50485054/4949/2811202603260826721054259783.pdf
-Punjab eProc | PB-260120 | 2026-12-21T23:59 | relevant |  | NEW | Request for Proposal FOR THE PROCUREMENT OF “TOTAL LAB AUTOMATION & FULLY AUTOMATIC 7 PART DIFFERENTIAL HEMATOLOGY ANALYZER” ON REAGENT RENTAL BASIS from Pre- Qualified firms. | Nishtar Medical College and Hospital Multan | https://eproc.punjab.gov.pk/Tenders/50485054/4950/0412202609150147522100260120.pdf
+Punjab eProc | PB-260120 | 2026-12-21T23:59 | relevant |  |  | Request for Proposal FOR THE PROCUREMENT OF “TOTAL LAB AUTOMATION & FULLY AUTOMATIC 7 PART DIFFERENTIAL HEMATOLOGY ANALYZER” ON REAGENT RENTAL BASIS from Pre- Qualified firms. | Nishtar Medical College and Hospital Multan | https://eproc.punjab.gov.pk/Tenders/50485054/4950/0412202609150147522100260120.pdf
 EPADS federal | P219723 | 2026-12-22T11:00 | relevant | FIT |  | SUPPLY OF CGI SHEETS (20 SWG) AT IFX STORE IN LAHORE | Pakistan Railways (Pakistan Railways) · Single Stage-Two Envelope | https://epads.gov.pk/opportunities/federal/procurements/219723
 EPADS federal | P227463 | 2026-12-22T11:00 | relevant | FIT |  | PROCUREMENT OF OUTDOOR FULL COLOR SMD LED VIDEO WALL SYSTEMS QTY.06 AT JINNAH INT’L AIRP... | Pakistan Airports Authority (PAA) · Single Stage-Two Envelope | https://epads.gov.pk/opportunities/federal/procurements/227463
 Punjab eProc | PB-259906 | 2026-12-22T23:59 | adjacent |  |  | PROCUREMENT OF CCTV CAMERAS, 64 CHANNEL NVR AND HARD DISKS 10 TB FOR PKLI & RC PRO-156-2026 | Pakistan Kidney Liver Institute and Research Center Trust | https://eproc.punjab.gov.pk/Tenders/50485054/4950/0112202604471225141082259906.pdf
